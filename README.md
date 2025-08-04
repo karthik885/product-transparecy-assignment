@@ -1,0 +1,1 @@
+# product-transparecy-assignment
